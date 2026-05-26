@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - WellnessQuest</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">⚡ WELLNESSQUEST</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="challenges.html">Challenges</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="npcs.html">NPCs</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="leaderboard.html">Leaderboard</a>
+          </li>
+        </ul>
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" href="login.html">Login</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="register.html">Register</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="py-4">
+    <div class="container mt-4">
+      <div class="row justify-content-center">
+        <div class="col-md-5">
+          <div class="card">
+            <div class="card-header text-center">
+              <h4 class="mb-0">LOGIN</h4>
+            </div>
+            <div class="card-body">
+              <!-- Warning message placeholder -->
+              <div id="warningCard" class="card border-danger mb-3 d-none">
+                <div class="card-body text-danger">
+                  <p id="warningText" class="card-text"></p>
+                </div>
+              </div>
+
+              <form id="loginForm">
+                <div class="mb-3">
+                  <label for="username" class="form-label">Username</label>
+                  <input type="text" class="form-control" id="username" placeholder="Enter your username" required>
+                </div>
+                
+                <div class="mb-3">
+                  <label for="password" class="form-label">Password</label>
+                  <input type="password" class="form-control" id="password" placeholder="Enter your password" required>
+                </div>
+
+                <div class="mb-3 form-check">
+                  <input type="checkbox" class="form-check-input" id="rememberMe">
+                  <label class="form-check-label text-muted-custom" for="rememberMe">Remember Me</label>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100">LOGIN</button>
+              </form>
+
+              <p class="text-center mt-3 text-muted-custom">
+                Don't have an account? <a href="register.html" class="text-cyan">Register here</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="mt-auto py-3 text-center" style="background-color: rgba(0,0,0,0.3); border-top: 1px solid var(--cyan);">
+    <p class="mb-0 text-muted-custom">BED CA2 &#169; Elliot Chang</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="./js/queryCmds.js"></script>
+  <script src="./js/getCurrentURL.js"></script>
+  <script src="./js/userNavbarToggle.js"></script>
+  <script src="./js/loginUser.js"></script>
+
+</body>
+</html>
