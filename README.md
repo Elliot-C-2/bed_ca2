@@ -1,6 +1,3 @@
-# Starter Repository for Assignment
-You are required to build your folder structures for your project.
-
 ## Gamified Wellness Challenge System
 A backend API for a gamified wellness platform where users complete health challenges
 to earn points and stats (intelligence, charm, courage). Features include:
